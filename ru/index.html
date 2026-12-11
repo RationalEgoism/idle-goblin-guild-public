@@ -7,6 +7,8 @@
   <meta name="description" content="Развивай гильдию гоблинов, автоматизируй добычу и возвращайся за накопленным утилём. Мобильный idle-симулятор для iOS и Android.">
   <title>Idle Goblin Guild — мобильный idle-симулятор про гоблинов</title>
   <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preload" as="image" href="../assets/working-cavern-mobile.webp" media="(width <= 850px)" fetchpriority="high">
+  <link rel="preload" as="image" href="../assets/working-cavern.webp" media="(width > 850px)" fetchpriority="high">
   <link rel="stylesheet" href="../guild.css">
   <script type="module" src="../guild.js"></script>
   <script type="module" src="../store-clicks.js"></script>
@@ -42,7 +44,7 @@
     <div class="wrap">
       <div class="hero__bar">
         <a class="brand" href="./" aria-label="Idle Goblin Guild">
-          <img src="../assets/logo.webp" alt="" width="340" height="180" fetchpriority="high">
+          <img src="../assets/logo.webp" alt="" width="340" height="180">
         </a>
         <details class="locale">
           <summary class="locale__toggle" aria-label="Язык сайта">
@@ -97,7 +99,7 @@
           <p>Бригада переполнила склад, пока тебя не было. Скрип оформил это как самовывоз.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="../assets/warehouse-closed.webp" data-still="../assets/warehouse-burst.webp" aria-label="Ворота распахиваются, а Грыз ставит табличку «Склад № 2»">
+          <video muted playsinline loading="lazy" preload="none" poster="../assets/warehouse-closed.webp" data-still="../assets/warehouse-burst.webp" aria-label="Ворота распахиваются, а Грыз ставит табличку «Склад № 2»">
             <source src="../assets/warehouse.mp4" type="video/mp4">
           </video>
         </figure>
@@ -117,7 +119,7 @@
         </div>
         <img class="foreman" src="../assets/gryz.webp" width="520" height="780" alt="" loading="lazy">
         <figure class="feature__media frame" data-landing>
-          <video muted loop playsinline preload="none" poster="../assets/production.webp" aria-label="Автоматическая добыча утиля в игре">
+          <video muted loop playsinline loading="lazy" preload="none" poster="../assets/production.webp" aria-label="Автоматическая добыча утиля в игре">
             <source src="../assets/production.mp4" type="video/mp4">
           </video>
         </figure>
@@ -131,7 +133,7 @@
           <p>Выполняй задания и забирай награды за новый ранг. Карьерный рост здесь меряют в метрах.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="../assets/rank-start.webp" data-still="../assets/rank.webp" aria-label="Гоблины поднимают вывеску второго ранга на канате">
+          <video muted playsinline loading="lazy" preload="none" poster="../assets/rank-start.webp" data-still="../assets/rank.webp" aria-label="Гоблины поднимают вывеску второго ранга на канате">
             <source src="../assets/rank.mp4" type="video/mp4">
           </video>
           <figcaption class="proof" hidden>
@@ -149,7 +151,7 @@
           <p>Открывай сундуки и собирай карты героев. Скрип спрашивает, кем они видят себя через пять уровней.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="../assets/chest-start.webp" data-still="../assets/chest.webp" aria-label="Карта Грыза вылетает из сундука, а Скрип оценивает кандидата">
+          <video muted playsinline loading="lazy" preload="none" poster="../assets/chest-start.webp" data-still="../assets/chest.webp" aria-label="Карта Грыза вылетает из сундука, а Скрип оценивает кандидата">
             <source src="../assets/chest.mp4" type="video/mp4">
           </video>
           <figcaption class="proof" hidden>

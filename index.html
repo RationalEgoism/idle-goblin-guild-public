@@ -7,6 +7,8 @@
   <meta name="description" content="Build a goblin guild, automate production and come back to a pile of scrap. Idle Goblin Guild is a mobile idle tycoon game for iOS and Android.">
   <title>Idle Goblin Guild — Mobile Idle Tycoon Game</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="preload" as="image" href="assets/working-cavern-mobile.webp" media="(width <= 850px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/working-cavern.webp" media="(width > 850px)" fetchpriority="high">
   <link rel="stylesheet" href="guild.css">
   <script type="module" src="guild.js"></script>
   <script type="module" src="store-clicks.js"></script>
@@ -42,7 +44,7 @@
     <div class="wrap">
       <div class="hero__bar">
         <a class="brand" href="./" aria-label="Idle Goblin Guild">
-          <img src="assets/logo.webp" alt="" width="340" height="180" fetchpriority="high">
+          <img src="assets/logo.webp" alt="" width="340" height="180">
         </a>
         <details class="locale">
           <summary class="locale__toggle" aria-label="Language">
@@ -97,7 +99,7 @@
           <p>Your crew filled the warehouse while you were away. Skrip filed the spill under curbside pickup.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="assets/warehouse-closed.webp" data-still="assets/warehouse-burst-en.webp" aria-label="The warehouse doors give way and Gryz plants a sign for warehouse number two">
+          <video muted playsinline loading="lazy" preload="none" poster="assets/warehouse-closed.webp" data-still="assets/warehouse-burst-en.webp" aria-label="The warehouse doors give way and Gryz plants a sign for warehouse number two">
             <source src="assets/warehouse-en.mp4" type="video/mp4">
           </video>
         </figure>
@@ -117,7 +119,7 @@
         </div>
         <img class="foreman" src="assets/gryz.webp" width="520" height="780" alt="" loading="lazy">
         <figure class="feature__media frame" data-landing>
-          <video muted loop playsinline preload="none" poster="assets/production-en.webp" aria-label="The real game shows automatic scrap production">
+          <video muted loop playsinline loading="lazy" preload="none" poster="assets/production-en.webp" aria-label="The real game shows automatic scrap production">
             <source src="assets/production-en.mp4" type="video/mp4">
           </video>
         </figure>
@@ -131,7 +133,7 @@
           <p>Complete tasks and claim rank rewards. Around here, career growth comes with a tape measure.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="assets/rank-start.webp" data-still="assets/rank.webp" aria-label="Goblins hoist the rank two sign on a rope">
+          <video muted playsinline loading="lazy" preload="none" poster="assets/rank-start.webp" data-still="assets/rank.webp" aria-label="Goblins hoist the rank two sign on a rope">
             <source src="assets/rank.mp4" type="video/mp4">
           </video>
           <figcaption class="proof" hidden>
@@ -149,7 +151,7 @@
           <p>Open chests and collect hero cards. Skrip asks where they see themselves in five levels.</p>
         </div>
         <figure class="feature__media frame" data-landing>
-          <video muted playsinline preload="none" poster="assets/chest-start.webp" data-still="assets/chest.webp" aria-label="Gryz’s card pops out of an open chest and Skrip sizes him up">
+          <video muted playsinline loading="lazy" preload="none" poster="assets/chest-start.webp" data-still="assets/chest.webp" aria-label="Gryz’s card pops out of an open chest and Skrip sizes him up">
             <source src="assets/chest.mp4" type="video/mp4">
           </video>
           <figcaption class="proof" hidden>
