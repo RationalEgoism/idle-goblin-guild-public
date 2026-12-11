@@ -9,6 +9,7 @@
   <link rel="icon" href="../assets/icon.png" type="image/png">
   <link rel="stylesheet" href="../guild.css">
   <script type="module" src="../guild.js"></script>
+  <script type="module" src="../store-clicks.js"></script>
   <link rel="canonical" href="https://rationalegoism.github.io/idle-goblin-guild-public/ru/">
   <link rel="alternate" hreflang="en" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
   <link rel="alternate" hreflang="ru" href="https://rationalegoism.github.io/idle-goblin-guild-public/ru/">
@@ -77,10 +78,10 @@
         </figure>
 
         <div class="stores hero__stores" role="group" aria-label="Скачать игру">
-          <a href="https://apps.apple.com/app/id6835460899">
+          <a href="https://apps.apple.com/app/id6835460899" data-store="app_store">
             <img src="../assets/app-store.webp" width="340" height="114" alt="Загрузить в App Store">
           </a>
-          <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+          <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild" data-store="google_play">
             <img src="../assets/google-play.webp" width="356" height="106" alt="Загрузить в Google Play">
           </a>
         </div>
@@ -172,10 +173,10 @@
               <img class="install__game" src="../assets/phone-ru.webp" width="440" height="978" alt="Игровой экран производства Idle Goblin Guild" loading="lazy">
               <div class="install__buttons">
                 <div class="stores" role="group" aria-label="Скачать игру">
-                  <a href="https://apps.apple.com/app/id6835460899">
+                  <a href="https://apps.apple.com/app/id6835460899" data-store="app_store">
                     <img src="../assets/app-store.webp" width="340" height="114" alt="Загрузить в App Store">
                   </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+                  <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild" data-store="google_play">
                     <img src="../assets/google-play.webp" width="356" height="106" alt="Загрузить в Google Play">
                   </a>
                 </div>
@@ -197,6 +198,7 @@
         <a href="../delete-account.html#ru">Удаление аккаунта</a>
       </nav>
     </div>
+    <p class="wrap footer__analytics">Считаем клики по магазинам в PostHog без cookies и профилей посетителей.</p>
   </footer>
 
   <dialog class="trailer-dialog" aria-label="Трейлер Idle Goblin Guild">

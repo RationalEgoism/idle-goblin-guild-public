@@ -423,6 +423,7 @@ html[data-lift] .install:not([data-open]):not(:focus-within) .install__phone { o
 .footer__layout { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere; }
 .legal { display: flex; justify-content: end; gap: 9px 23px; flex-wrap: wrap; }
 .footer__layout a { text-underline-offset: 3px; }
+.footer__analytics { margin-top: 12px; color: var(--muted); font-size: .75rem; }
 
 .trailer-dialog {
   width: min(940px, calc(100% - 24px));
