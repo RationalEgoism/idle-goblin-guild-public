@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Dela Gothic";
-  src: url("assets/DelaGothicOne-Regular.ttf") format("truetype");
+  src: url("assets/DelaGothicOne-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
