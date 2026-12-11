@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101915">
+  <meta name="description" content="Развивай гильдию гоблинов, автоматизируй добычу и возвращайся за накопленным утилём. Мобильный idle-симулятор для iOS и Android.">
+  <title>Idle Goblin Guild — мобильный idle-симулятор про гоблинов</title>
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="../guild.css">
+  <script type="module" src="../guild.js"></script>
+  <link rel="canonical" href="https://rationalegoism.github.io/idle-goblin-guild-public/ru/">
+  <link rel="alternate" hreflang="en" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
+  <link rel="alternate" hreflang="ru" href="https://rationalegoism.github.io/idle-goblin-guild-public/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
+</head>
+<body class="journey">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="lift" aria-hidden="true">
+    <img class="lift__winch" src="../assets/mine-winch.webp" width="360" height="240" alt="">
+    <span class="lift__rope"></span>
+    <div class="lift__cargo">
+      <img src="../assets/lift-cargo.webp" width="400" height="530" alt="">
+    </div>
+  </div>
+
+  <header class="hero" data-stop>
+    <div class="wrap">
+      <div class="hero__bar">
+        <a class="brand" href="./" aria-label="Idle Goblin Guild">
+          <img src="../assets/logo.webp" alt="" width="340" height="180" fetchpriority="high">
+        </a>
+        <details class="locale">
+          <summary class="locale__toggle" aria-label="Язык сайта">
+            <img class="locale__current" src="../assets/flag-ru.png" width="25" height="16" alt="">
+            <span class="locale__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="locale__options">
+            <a href="../ru/" hreflang="ru" lang="ru" aria-label="Русский" aria-current="true">
+              <img src="../assets/flag-ru.png" width="25" height="16" alt="">
+            </a>
+            <a href="../en/" hreflang="en" lang="en" aria-label="English">
+              <img src="../assets/flag-us.png" width="25" height="16" alt="">
+            </a>
+          </div>
+        </details>
+      </div>
+
+      <div class="hero__layout">
+        <div class="hero__copy">
+          <p class="hero__genre">Мобильный idle-симулятор</p>
+          <h1><span>Ты ушёл.</span> <strong>Гоблины пашут.</strong></h1>
+          <p>Строй гильдию и автоматизируй добычу. Гоблины уже записали твой выходной как сверхурочные.</p>
+        </div>
+
+        <figure class="trailer" data-landing>
+          <button type="button" class="trailer__poster frame" aria-label="Включить трейлер">
+            <img src="../assets/trailer.webp" alt="" width="1152" height="649" fetchpriority="high">
+            <span class="trailer__play" aria-hidden="true"></span>
+          </button>
+          <figcaption class="trailer__caption">
+            <a href="https://www.youtube.com/watch?v=B69enUE1sBs" target="_blank" rel="noopener">YouTube <span aria-hidden="true">·</span> 0:24</a>
+          </figcaption>
+        </figure>
+
+        <div class="stores hero__stores" role="group" aria-label="Скачать игру">
+          <a href="https://apps.apple.com/app/id6835460899">
+            <img src="../assets/app-store.webp" width="340" height="114" alt="Загрузить в App Store">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+            <img src="../assets/google-play.webp" width="356" height="106" alt="Загрузить в Google Play">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="feature feature--warehouse" data-stop data-cue="warehouse" aria-labelledby="warehouse-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="warehouse-title"><span>Склад</span> <strong>не выдержал.</strong></h2>
+          <p>Бригада переполнила склад, пока тебя не было. Скрип оформил это как самовывоз.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="../assets/warehouse-closed.webp" data-still="../assets/warehouse-burst.webp" aria-label="Ворота распахиваются, а Грыз ставит табличку «Склад № 2»">
+            <source src="../assets/warehouse.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--production feature--right" data-stop data-cue="production" aria-labelledby="production-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="production-title"><span>Добычу</span> <strong>поручи Грызу.</strong></h2>
+          <p>Гоблины тащат всё, что плохо прикручено. Остальное откручивают. Грыз ставит добычу на автомат, а ты, босс, решаешь, куда вложить утиль.</p>
+          <ol class="chain" aria-label="Ступени производства">
+            <li><img src="../assets/production-camp.webp" width="108" height="108" alt="" loading="lazy"><span>Лагерь</span></li>
+            <li><img src="../assets/production-crew.webp" width="108" height="108" alt="" loading="lazy"><span>Бригада</span></li>
+            <li><img src="../assets/production-collectors.webp" width="108" height="108" alt="" loading="lazy"><span>Хламосборщики</span></li>
+          </ol>
+        </div>
+        <img class="foreman" src="../assets/gryz.webp" width="520" height="780" alt="" loading="lazy">
+        <figure class="feature__media frame" data-landing>
+          <video muted loop playsinline preload="none" poster="../assets/production.webp" aria-label="Автоматическая добыча утиля в игре">
+            <source src="../assets/production.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--rank" data-stop data-cue="rank" aria-labelledby="rank-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="rank-title"><span>Ранг повысили.</span> <strong>Вывеску тоже.</strong></h2>
+          <p>Выполняй задания и забирай награды за новый ранг. Карьерный рост здесь меряют в метрах.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="../assets/rank-start.webp" data-still="../assets/rank.webp" aria-label="Гоблины поднимают вывеску второго ранга на канате">
+            <source src="../assets/rank.mp4" type="video/mp4">
+          </video>
+          <figcaption class="proof" hidden>
+            <img src="../assets/proof-rank.webp" width="260" height="413" alt="" loading="lazy">
+            <span><small>В игре</small><strong>Ранг 2</strong></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--chest feature--right" data-stop data-cue="chest" aria-labelledby="chest-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="chest-title"><span>Есть вакансия.</span> <strong>Есть сундук.</strong></h2>
+          <p>Открывай сундуки и собирай карты героев. Скрип спрашивает, кем они видят себя через пять уровней.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="../assets/chest-start.webp" data-still="../assets/chest.webp" aria-label="Карта Грыза вылетает из сундука, а Скрип оценивает кандидата">
+            <source src="../assets/chest.mp4" type="video/mp4">
+          </video>
+          <figcaption class="proof" hidden>
+            <img src="../assets/proof-chest.webp" width="250" height="216" alt="" loading="lazy">
+            <span><small>В игре</small><strong>Карта Грыза</strong></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="install" id="install" data-stop data-cue="install" aria-labelledby="install-title">
+      <div class="wrap install__layout">
+        <div class="install__copy">
+          <h2 id="install-title"><span>Гильдия</span> <strong>ждёт босса.</strong></h2>
+          <p>Ты в графике. Пока карандашом.</p>
+        </div>
+        <div class="install__dock">
+          <div class="install__glow" aria-hidden="true"></div>
+          <div class="install__phone">
+            <div class="install__screen">
+              <img class="install__game" src="../assets/phone-ru.webp" width="440" height="978" alt="Игровой экран производства Idle Goblin Guild" loading="lazy">
+              <div class="install__buttons">
+                <div class="stores" role="group" aria-label="Скачать игру">
+                  <a href="https://apps.apple.com/app/id6835460899">
+                    <img src="../assets/app-store.webp" width="340" height="114" alt="Загрузить в App Store">
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+                    <img src="../assets/google-play.webp" width="356" height="106" alt="Загрузить в Google Play">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img class="install__chest" src="../assets/lift-cargo-open.webp" width="600" height="620" alt="" loading="lazy">
+          <img class="install__closed" src="../assets/lift-cargo.webp" data-landing width="400" height="530" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__layout">
+      <p><span>Поддержка</span> <span aria-hidden="true">·</span> <a href="mailto:abanamatb@gmail.com">abanamatb@gmail.com</a></p>
+      <nav class="legal" aria-label="Правовая информация">
+        <a href="../privacy.html#ru">Конфиденциальность</a>
+        <a href="../delete-account.html#ru">Удаление аккаунта</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="trailer-dialog" aria-label="Трейлер Idle Goblin Guild">
+    <form method="dialog" class="trailer-dialog__bar">
+      <button autofocus class="trailer-dialog__close" aria-label="Закрыть трейлер">×</button>
+    </form>
+    <iframe title="Idle Goblin Guild — The Crew’s Got It" referrerpolicy="strict-origin-when-cross-origin"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    <a class="trailer-dialog__youtube" href="https://www.youtube.com/watch?v=B69enUE1sBs" target="_blank" rel="noopener">Смотреть на YouTube</a>
+  </dialog>
+</body>
+</html>

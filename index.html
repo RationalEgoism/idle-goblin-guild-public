@@ -1,9 +1,198 @@
 <!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Idle Goblin Guild — Support</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<h1>Idle Goblin Guild</h1>
-<p>Developer / Разработчик: Stanislav Talanov</p>
-<p>Support / Поддержка: <a href="mailto:abanamatb@gmail.com">abanamatb@gmail.com</a></p>
-<ul><li><a href="privacy.html#en">Privacy Policy</a> / <a href="privacy.html#ru" lang="ru">Политика конфиденциальности</a></li><li><a href="delete-account.html#en">Delete account and data</a> / <a href="delete-account.html#ru" lang="ru">Удаление аккаунта и данных</a></li></ul>
-</main></body></html>
+<html lang="en" data-landing-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101915">
+  <meta name="description" content="Build a goblin guild, automate production and come back to a pile of scrap. Idle Goblin Guild is a mobile idle tycoon game for iOS and Android.">
+  <title>Idle Goblin Guild — Mobile Idle Tycoon Game</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="guild.css">
+  <script type="module" src="guild.js"></script>
+  <link rel="canonical" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
+  <link rel="alternate" hreflang="en" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
+  <link rel="alternate" hreflang="ru" href="https://rationalegoism.github.io/idle-goblin-guild-public/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://rationalegoism.github.io/idle-goblin-guild-public/en/">
+</head>
+<body class="journey">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="lift" aria-hidden="true">
+    <img class="lift__winch" src="assets/mine-winch.webp" width="360" height="240" alt="">
+    <span class="lift__rope"></span>
+    <div class="lift__cargo">
+      <img src="assets/lift-cargo.webp" width="400" height="530" alt="">
+    </div>
+  </div>
+
+  <header class="hero" data-stop>
+    <div class="wrap">
+      <div class="hero__bar">
+        <a class="brand" href="./" aria-label="Idle Goblin Guild">
+          <img src="assets/logo.webp" alt="" width="340" height="180" fetchpriority="high">
+        </a>
+        <details class="locale">
+          <summary class="locale__toggle" aria-label="Language">
+            <img class="locale__current" src="assets/flag-us.png" width="25" height="16" alt="">
+            <span class="locale__chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="locale__options">
+            <a href="ru/" hreflang="ru" lang="ru" aria-label="Русский">
+              <img src="assets/flag-ru.png" width="25" height="16" alt="">
+            </a>
+            <a href="en/" hreflang="en" lang="en" aria-label="English" aria-current="true">
+              <img src="assets/flag-us.png" width="25" height="16" alt="">
+            </a>
+          </div>
+        </details>
+      </div>
+
+      <div class="hero__layout">
+        <div class="hero__copy">
+          <p class="hero__genre">Mobile idle tycoon game</p>
+          <h1><span>You’re away.</span> <strong>Goblins grind.</strong></h1>
+          <p>Build your guild and automate production. The goblins have already logged your day off as overtime.</p>
+        </div>
+
+        <figure class="trailer" data-landing>
+          <button type="button" class="trailer__poster frame" aria-label="Play the trailer">
+            <img src="assets/trailer.webp" alt="" width="1152" height="649" fetchpriority="high">
+            <span class="trailer__play" aria-hidden="true"></span>
+          </button>
+          <figcaption class="trailer__caption">
+            <a href="https://www.youtube.com/watch?v=B69enUE1sBs" target="_blank" rel="noopener">YouTube <span aria-hidden="true">·</span> 0:24</a>
+          </figcaption>
+        </figure>
+
+        <div class="stores hero__stores" role="group" aria-label="Get the game">
+          <a href="https://apps.apple.com/app/id6835460899">
+            <img src="assets/app-store.webp" width="340" height="114" alt="Download on the App Store">
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+            <img src="assets/google-play.webp" width="356" height="106" alt="Get it on Google Play">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="feature feature--warehouse" data-stop data-cue="warehouse" aria-labelledby="warehouse-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="warehouse-title"><span>The warehouse</span> <strong>gave out.</strong></h2>
+          <p>Your crew filled the warehouse while you were away. Skrip filed the spill under curbside pickup.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="assets/warehouse-closed.webp" data-still="assets/warehouse-burst-en.webp" aria-label="The warehouse doors give way and Gryz plants a sign for warehouse number two">
+            <source src="assets/warehouse-en.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--production feature--right" data-stop data-cue="production" aria-labelledby="production-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="production-title"><span>The mining?</span> <strong>Leave it to Gryz.</strong></h2>
+          <p>Goblins haul off anything that isn’t bolted down. The rest just takes a wrench. Gryz keeps the scrap coming, and you decide what to upgrade.</p>
+          <ol class="chain" aria-label="Production stages">
+            <li><img src="assets/production-camp.webp" width="108" height="108" alt="" loading="lazy"><span>Camp</span></li>
+            <li><img src="assets/production-crew.webp" width="108" height="108" alt="" loading="lazy"><span>Crew</span></li>
+            <li><img src="assets/production-collectors.webp" width="108" height="108" alt="" loading="lazy"><span>Scrap Collectors</span></li>
+          </ol>
+        </div>
+        <img class="foreman" src="assets/gryz.webp" width="520" height="780" alt="" loading="lazy">
+        <figure class="feature__media frame" data-landing>
+          <video muted loop playsinline preload="none" poster="assets/production-en.webp" aria-label="The real game shows automatic scrap production">
+            <source src="assets/production-en.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--rank" data-stop data-cue="rank" aria-labelledby="rank-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="rank-title"><span>Rank went up.</span> <strong>So did the sign.</strong></h2>
+          <p>Complete tasks and claim rank rewards. Around here, career growth comes with a tape measure.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="assets/rank-start.webp" data-still="assets/rank.webp" aria-label="Goblins hoist the rank two sign on a rope">
+            <source src="assets/rank.mp4" type="video/mp4">
+          </video>
+          <figcaption class="proof" hidden>
+            <img src="assets/proof-rank.webp" width="260" height="413" alt="" loading="lazy">
+            <span><small>In game</small><strong>Rank 2</strong></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature feature--chest feature--right" data-stop data-cue="chest" aria-labelledby="chest-title">
+      <div class="wrap feature__layout">
+        <div class="feature__copy">
+          <h2 id="chest-title"><span>Job opening.</span> <strong>Chest opening.</strong></h2>
+          <p>Open chests and collect hero cards. Skrip asks where they see themselves in five levels.</p>
+        </div>
+        <figure class="feature__media frame" data-landing>
+          <video muted playsinline preload="none" poster="assets/chest-start.webp" data-still="assets/chest.webp" aria-label="Gryz’s card pops out of an open chest and Skrip sizes him up">
+            <source src="assets/chest.mp4" type="video/mp4">
+          </video>
+          <figcaption class="proof" hidden>
+            <img src="assets/proof-chest.webp" width="250" height="216" alt="" loading="lazy">
+            <span><small>In game</small><strong>Gryz’s card</strong></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="install" id="install" data-stop data-cue="install" aria-labelledby="install-title">
+      <div class="wrap install__layout">
+        <div class="install__copy">
+          <h2 id="install-title"><span>Your crew</span> <strong>is waiting.</strong></h2>
+          <p>You’re on the roster. In pencil.</p>
+        </div>
+        <div class="install__dock">
+          <div class="install__glow" aria-hidden="true"></div>
+          <div class="install__phone">
+            <div class="install__screen">
+              <img class="install__game" src="assets/phone-en.webp" width="440" height="926" alt="The Idle Goblin Guild production screen" loading="lazy">
+              <div class="install__buttons">
+                <div class="stores" role="group" aria-label="Get the game">
+                  <a href="https://apps.apple.com/app/id6835460899">
+                    <img src="assets/app-store.webp" width="340" height="114" alt="Download on the App Store">
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.abanamatb.idleGoblinGuild">
+                    <img src="assets/google-play.webp" width="356" height="106" alt="Get it on Google Play">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img class="install__chest" src="assets/lift-cargo-open.webp" width="600" height="620" alt="" loading="lazy">
+          <img class="install__closed" src="assets/lift-cargo.webp" data-landing width="400" height="530" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__layout">
+      <p><span>Support</span> <span aria-hidden="true">·</span> <a href="mailto:abanamatb@gmail.com">abanamatb@gmail.com</a></p>
+      <nav class="legal" aria-label="Legal information">
+        <a href="privacy.html#en">Privacy policy</a>
+        <a href="delete-account.html#en">Delete account</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="trailer-dialog" aria-label="Idle Goblin Guild trailer">
+    <form method="dialog" class="trailer-dialog__bar">
+      <button autofocus class="trailer-dialog__close" aria-label="Close trailer">×</button>
+    </form>
+    <iframe title="Idle Goblin Guild — The Crew’s Got It" referrerpolicy="strict-origin-when-cross-origin"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    <a class="trailer-dialog__youtube" href="https://www.youtube.com/watch?v=B69enUE1sBs" target="_blank" rel="noopener">Watch on YouTube</a>
+  </dialog>
+</body>
+</html>
